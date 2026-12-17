@@ -1,3 +1,4 @@
+"""Vanilla-coffee room scent recipe, inside the 800-character gate."""
 import os
 from pathlib import Path
 
